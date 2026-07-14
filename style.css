@@ -420,6 +420,14 @@ li {
   overflow: hidden;
 }
 
+.text-project-card {
+  grid-template-columns: 1fr;
+}
+
+.text-project-card .project-body {
+  max-width: 880px;
+}
+
 .project-media {
   margin: 0;
   min-height: 100%;

@@ -7,6 +7,7 @@
   <meta name="keywords" content="Robotics, ROS, Motion Planning, Control, Embedded Systems, LLM-RL, AGV, Wheel-Legged Robot" />
   <meta name="author" content="Pei Yang" />
   <title>裴阳 | Robotics & Control Portfolio</title>
+  <link rel="preload" as="image" href="assets/images/hero-lab.webp" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -42,16 +43,19 @@
           </div>
         </div>
 
-        <aside class="profile-card">
-          <div class="avatar">PY</div>
-          <h3>Pei Yang</h3>
-          <p>UESTC · Mechanical Engineering</p>
-          <div class="profile-list">
-            <span>📍 成都 / Chengdu</span>
-            <span>🎯 求职方向：机器人规控 / ROS / 嵌入式</span>
-            <span>📧 <a href="mailto:domo12345678@163.com">domo12345678@163.com</a></span>
+        <div class="hero-showcase" aria-label="Robotics portfolio highlights">
+          <img class="hero-main-image" src="assets/images/hero-lab.webp" alt="机器人实验室、移动底盘与导航地图可视化" />
+          <div class="hero-thumb-row">
+            <figure>
+              <img src="assets/images/wheel-legged-real.webp" alt="多模态并联式轮腿式机器人实机" />
+              <figcaption>Wheel-Legged Robot</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/images/arm-workflow.webp" alt="机械臂视觉识别与实机堆叠实验流程" />
+              <figcaption>Embodied Manipulation</figcaption>
+            </figure>
           </div>
-        </aside>
+        </div>
       </div>
     </section>
 
@@ -106,7 +110,7 @@
             </div>
             <div class="focus-card">
               <h3>具身智能</h3>
-              <p>LLM-TAMP、RGB-D 三维定位、MuJoCo 验证、SAC 强化学习控制。</p>
+              <p>LLM-TAMP、开放词汇感知、MuJoCo 数字孪生、失败反馈闭环。</p>
             </div>
           </div>
         </div>
@@ -142,7 +146,8 @@
         <p class="section-tag">Experience</p>
         <h2>实习与竞赛经历</h2>
         <div class="cards-grid">
-          <article class="card">
+          <article class="card visual-card">
+            <img src="assets/images/agv-navigation.webp" alt="工程车辆与移动机器人导航规划可视化" />
             <div class="card-head">
               <h3>中冶赛迪技术研究中心</h3>
               <span>2025.01 - 2025.04</span>
@@ -155,7 +160,8 @@
             </ul>
           </article>
 
-          <article class="card">
+          <article class="card visual-card">
+            <img src="assets/images/arm-system.webp" alt="机械臂任务规划与执行闭环机制图" />
             <div class="card-head">
               <h3>重庆云禾雪物联网科技公司</h3>
               <span>2025.06 - 2025.08</span>
@@ -167,7 +173,8 @@
             </ul>
           </article>
 
-          <article class="card">
+          <article class="card visual-card">
+            <img src="assets/images/infantry-robot.webp" alt="机器人竞赛步兵机器人实机" />
             <div class="card-head">
               <h3>全国大学生机器人大赛</h3>
               <span>2022.08 - 2023.12</span>
@@ -189,8 +196,11 @@
         <h2>代表项目</h2>
         <div class="project-list">
           <article class="project-card">
-            <div class="project-index">01</div>
-            <div>
+            <figure class="project-media">
+              <img src="assets/images/agv-navigation.webp" alt="AGV 全局定位与导航路径可视化" />
+            </figure>
+            <div class="project-body">
+              <span class="project-index">01</span>
               <h3>智能 AGV 助厕机器人</h3>
               <p class="project-meta">ROS · C++ · RK3588 · AMCL · KD-Tree · OpenMP · Ceres</p>
               <p>
@@ -205,8 +215,11 @@
           </article>
 
           <article class="project-card">
-            <div class="project-index">02</div>
-            <div>
+            <figure class="project-media">
+              <img src="assets/images/wheel-legged-real.webp" alt="轮腿机器人实机结构" />
+            </figure>
+            <div class="project-body">
+              <span class="project-index">02</span>
               <h3>多模态并联式轮腿式机器人</h3>
               <p class="project-meta">STM32F407 · FreeRTOS · LQR · VMC · Mahony · Kalman Filter</p>
               <p>
@@ -221,17 +234,39 @@
           </article>
 
           <article class="project-card">
-            <div class="project-index">03</div>
-            <div>
-              <h3>基于 LLM-RL 的六自由度机械臂闭环规划与控制系统</h3>
-              <p class="project-meta">LLM-TAMP · Grounding DINO · SAM · RGB-D · MuJoCo · SAC</p>
+            <figure class="project-media">
+              <img src="assets/images/arm-workflow.webp" alt="机械臂视觉识别、抓取和堆叠实机实验" />
+            </figure>
+            <div class="project-body">
+              <span class="project-index">03</span>
+              <h3>轻量级 LLM-TAMP 机械臂闭环操作系统</h3>
+              <p class="project-meta">LLM-TAMP · Grounding DINO · SAM · RGB-D · MuJoCo · IK</p>
               <p>
                 针对 LLM 直接生成动作缺乏物理约束的问题，构建 LLM-TAMP 闭环框架，
                 将输出约束为感知、移动、夹爪、完成四类动作，并通过状态反馈驱动失败重规划。
               </p>
               <p>
-                融合 Grounding DINO、SAM 与 RGB-D 反投影实现开放词汇三维定位，结合 MuJoCo 完成 IK、碰撞与放置验证；
-                实验有效堆叠率达 87%，并打通 D435i、Dummy 机械臂与实机运行链路。
+                融合 Grounding DINO、SAM 与三维中心恢复实现开放词汇定位，结合 MuJoCo 完成 IK、碰撞与放置验证；
+                引入 recent failure trace 后，最终有效堆叠率由 70% 提升至 95%。
+              </p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <figure class="project-media">
+              <img src="assets/images/robocon-cad.webp" alt="全国大学生机器人大赛机器人 CAD 结构" />
+            </figure>
+            <div class="project-body">
+              <span class="project-index">04</span>
+              <h3>全国大学生机器人大赛机器人底盘与定位系统</h3>
+              <p class="project-meta">STM32 · CAN · SBUS · Servo Control · IMU · Odometry</p>
+              <p>
+                面向异构舵轮底盘构建运动学正逆解模型，基于 SBUS 遥控协议与 CAN 总线驱动直流无刷电机，
+                完成机器人全向运动控制。
+              </p>
+              <p>
+                开发多模态伺服电机驱动层和融合 IMU、轮式里程计、激光测距的状态观测链路，
+                为赛场任务提供低延迟全场绝对坐标。
               </p>
             </div>
           </article>

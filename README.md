@@ -1,63 +1,58 @@
-# domopy.github.io
+# Pei Yang Portfolio
 
-这是裴阳的 GitHub Pages 个人主页项目，用于展示个人简介、教育经历、实习经历、代表项目、重点奖项与技术栈。
+This repository hosts Pei Yang's personal GitHub Pages portfolio:
 
-## 页面定位
+<https://domopy.github.io>
 
-该主页定位为：
+The site presents Pei Yang's background in robotics, embedded systems, ROS development, motion planning, and control-oriented engineering practice.
 
-- 在线简历
-- 机器人 / 嵌入式 / 规划控制方向作品集
-- GitHub 项目入口
-- 简历投递时的补充展示页面
+## Overview
 
-## 目录结构
+The portfolio is designed as an online supplement to a resume. It highlights education, internship experience, robotics competition experience, representative projects, awards, technical skills, and downloadable application materials.
+
+## Featured Areas
+
+- Robotics planning and control
+- ROS/Linux robot software development
+- Embedded control with STM32, FreeRTOS, CAN, UART, and sensor interfaces
+- Wheel-legged robot modeling, state estimation, and LQR/VMC control
+- AGV localization, navigation, and communication systems
+- LLM-TAMP based embodied manipulation experiments
+- Competition robotics system design and debugging
+
+## Representative Projects
+
+- **Smart AGV Assistive Toilet Robot**
+  ROS/C++ localization and navigation system based on RK3588, AMCL-style particle filtering, KD-Tree laser matching, OpenMP acceleration, costmap construction, global planning, and dynamic replanning.
+
+- **Multimodal Parallel Wheel-Legged Robot**
+  Wheel-legged robot system with Mahony attitude estimation, Kalman filtering, five-bar linkage modeling, LQR/VMC control, and Simscape-to-STM32 deployment.
+
+- **Lightweight LLM-TAMP Robotic Arm Closed-Loop System**
+  Embodied manipulation prototype integrating LLM planning, Grounding DINO, SAM, MuJoCo validation, IK, execution verification, and recent failure trace feedback.
+
+- **Robocon Robot Chassis and Localization System**
+  Competition robot electrical-control work covering chassis kinematics, CAN motor control, SBUS remote control, servo drive layers, IMU/odometry fusion, and field localization.
+
+## Downloadable Materials
+
+- [Resume PDF](assets/resume.pdf)
+- [Portfolio PPT](assets/portfolio.pptx)
+
+## Repository Structure
 
 ```text
 domopy.github.io/
 ├── index.html
 ├── style.css
 ├── assets/
-│   └── resume.docx
+│   ├── resume.pdf
+│   ├── portfolio.pptx
+│   └── images/
 └── README.md
 ```
 
-## 部署方法
+## Contact
 
-1. 在 GitHub 新建仓库，仓库名必须是：
-
-```text
-domopy.github.io
-```
-
-2. 将本项目所有文件上传到仓库根目录。
-
-3. 进入仓库：
-
-```text
-Settings -> Pages
-```
-
-4. 发布源选择：
-
-```text
-Deploy from a branch
-Branch: main
-Folder: /root
-```
-
-5. 稍等片刻后访问：
-
-```text
-https://domopy.github.io
-```
-
-## 后续建议
-
-- 将 `assets/resume.docx` 替换为自己的 PDF 简历，并把 `index.html` 中的下载链接改成 `assets/resume.pdf`。
-- 如果不想公开手机号，可以只保留邮箱和 GitHub。
-- 后续可以给每个项目单独建立详情页，例如：
-  - `projects/agv.html`
-  - `projects/wheel-legged-robot.html`
-  - `projects/llm-rl-arm.html`
-- 如果有项目视频，可以放到 Bilibili、YouTube 或 GitHub Release，再在主页项目卡片中加入链接。
+- Email: <domo12345678@163.com>
+- GitHub: <https://github.com/domopy>
